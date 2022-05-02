@@ -1,1 +1,4 @@
-Welcome to the JSTColorPicker-Wiki-CN wiki!
+欢迎你访问 JSTColorPicker 中文使用手册！
+本手册尚处于编写阶段……
+
+_拉屎一时爽，包屎火葬场。_
