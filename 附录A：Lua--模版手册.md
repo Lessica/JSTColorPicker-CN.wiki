@@ -28,4 +28,6 @@ end
 
 Lua 中有一个全局变量表，称为 `_G`。JSTColorPicker 会向该表中植入一些字符串变量，用于模版执行环境的判断。目前支持的值有：
 
+- `_G['platformVersion']`：JSTColorPicker 的版本号，如 `2.12`。
 - `_G['applicationSupportDirectory']`：JSTColorPicker 的应用程序支持路径。用于存放 JSTColorPicker 的模版、标签定义等相关文件。
+- `_G['self']`：当前 Lua 文件的路径。
