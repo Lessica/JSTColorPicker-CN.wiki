@@ -1,4 +1,7 @@
-JSTColorPicker 提供了一些额外的命令行工具可供使用，以便于你在其他技术栈中实现对 JSTColorPicker 图像文档的读取。
+JSTColorPicker 提供了一些额外的命令行工具可供使用，以便于你在其他技术栈中实现对 JSTColorPicker 图像文档的读取。在使用这些工具之前，你需要将 `/Applications/JSTColorPicker.app/Contents/MacOS` 添加到你终端的环境变量 `PATH` 当中。如果你是一名开发者，你应当知晓该如何做。但是，以防万一，这里提供了一些可供参考的文档链接：
+
+- [在 Mac 上的“终端”中使用环境变量 - Apple 支持 (中国)](https://support.apple.com/zh-cn/guide/terminal/apd382cc5fa-4f58-4449-b20a-41c53c006f8f/mac)
+- [在 Mac 上打开或退出“终端” - Apple 支持 (中国)](https://support.apple.com/zh-cn/guide/terminal/apd5265185d-f365-44cb-8b09-71a064a42125/2.12/mac/11.0)
 
 > 🌟 小贴士
 > 
