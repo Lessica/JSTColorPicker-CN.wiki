@@ -9,12 +9,16 @@
 <p align="center">欢迎你访问 JSTColorPicker 中文使用手册！点击右侧边栏可以预览各个章节。</p>
 
 <p align="center"><i>Lessica &lt;82flex@gmail.com&gt;</i></p>
-<p align="center"><i>最后修改日期：2022年5月6日</i></p>
+<p align="center"><i>最后修改日期：2022年6月1日</i></p>
 
 
 ### 更新日志
 
 #### 2022年5月6日
 
-首次发版。
+- 首次发版。
 
+
+#### 2022年6月1日
+
+- 补充 “检视器” 相关内容。
